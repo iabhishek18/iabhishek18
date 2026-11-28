@@ -1,4 +1,4 @@
-name: Four in a Row
+name: Profile games
 
 on:
   issues:
@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   move:
-    if: startsWith(github.event.issue.title, 'four|')
+    if: startsWith(github.event.issue.title, 'four|') || startsWith(github.event.issue.title, 'hangman|') || startsWith(github.event.issue.title, 'battle|')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -33,13 +33,13 @@ jobs:
             git fetch -q origin "$GITHUB_REF_NAME"
             git reset -q --hard "origin/$GITHUB_REF_NAME"
             set +e
-            python3 .github/scripts/four_in_a_row.py "$ISSUE_TITLE" "$ISSUE_AUTHOR"
+            python3 .github/scripts/play.py "$ISSUE_TITLE" "$ISSUE_AUTHOR"
             code=$?
             set -e
             [ "$code" = 3 ] && exit 0      # invalid move: just comment
             [ "$code" = 0 ] || exit "$code"
-            git add README.md game/state.json
-            git commit -q -m "Four in a Row: @$ISSUE_AUTHOR played (#$ISSUE_NUMBER)"
+            git add README.md game/
+            git commit -q -m "Game move by @$ISSUE_AUTHOR (#$ISSUE_NUMBER)"
             git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep $((RANDOM % 5 + 2))
           done

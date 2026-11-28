@@ -1,0 +1,14 @@
+{
+ "stats": {
+  "won": 0,
+  "best": null
+ },
+ "players": {},
+ "recent": [],
+ "last_result": "",
+ "game": 1,
+ "fleet": "XX1dXTAgLDZbICxdMCAsNVtbIDoic2xsZWMiICwidGFvQiBsb3J0YVAiIDoiZW1hbiJ7ICx9XV0zICw3WyAsXTIgLDdbWyA6InNsbGVjIiAsInJleW9ydHNlRCIgOiJlbWFuInsgLH1dXTIgLDJbICxdMiAsMVsgLF0yICwwW1sgOiJzbGxlYyIgLCJlbmlyYW1idVMiIDoiZW1hbiJ7ICx9XV02ICwwWyAsXTUgLDBbICxdNCAsMFtbIDoic2xsZWMiICwicmVzaXVyQyIgOiJlbWFuInsgLH1dXTUgLDZbICxdNSAsNVsgLF01ICw0WyAsXTUgLDNbWyA6InNsbGVjIiAsInJlaXJyYUMiIDoiZW1hbiJ7Ww==",
+ "shots": {},
+ "sunk": [],
+ "fired": 0
+}
