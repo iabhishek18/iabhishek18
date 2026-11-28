@@ -185,6 +185,37 @@ me.say_hi()
 <hr>
 <br>
 
+<h2 align="center">🎮 Play Four in a Row</h2>
+
+<p align="center"><samp>Everyone plays the same game against my bot. Connect four 🔴 in a row — across, down or diagonally — to win.</samp></p>
+
+<!-- GAME:START -->
+
+<div align="center">
+
+**Game #1** · it's **your** turn 🔴 — click a column number to drop a disc
+
+| [**1**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**2**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**3**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**4**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**5**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**6**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**7**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+
+🏆 Community wins: **0** · 🤖 Bot wins: **0** · 🤝 Draws: **0**
+
+</div>
+
+<sub>How it works: clicking a number opens a pre-filled issue; a GitHub Action plays your move, lets the bot reply and updates this board. Everyone plays the same game together.</sub>
+
+<!-- GAME:END -->
+
+<br>
+<hr>
+<br>
+
 <h2 align="center">📈 GitHub Analytics</h2>
 
 <p align="center">

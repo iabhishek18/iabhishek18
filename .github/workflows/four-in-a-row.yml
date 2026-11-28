@@ -1,0 +1,54 @@
+name: Four in a Row
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'four|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      # Untrusted input: only ever used through env vars, never inlined into scripts.
+      ISSUE_TITLE: ${{ github.event.issue.title }}
+      ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Play the move
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Several people can move at once: replay the move on the latest board until the push lands.
+          for attempt in 1 2 3 4 5 6; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard "origin/$GITHUB_REF_NAME"
+            set +e
+            python3 .github/scripts/four_in_a_row.py "$ISSUE_TITLE" "$ISSUE_AUTHOR"
+            code=$?
+            set -e
+            [ "$code" = 3 ] && exit 0      # invalid move: just comment
+            [ "$code" = 0 ] || exit "$code"
+            git add README.md game/state.json
+            git commit -q -m "Four in a Row: @$ISSUE_AUTHOR played (#$ISSUE_NUMBER)"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((RANDOM % 5 + 2))
+          done
+          echo "Could not push after several attempts" >&2
+          exit 1
+
+      - name: Reply and close the issue
+        if: always()
+        run: |
+          [ -f game/comment.md ] || echo "Something went wrong playing this move — please try again from the profile." > game/comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file game/comment.md
+          gh issue close "$ISSUE_NUMBER"
