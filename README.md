@@ -51,63 +51,23 @@
 <br>
 
 <!-- About Section -->
-<h2 align="center">👨‍💻 About Me</h2>
-
-<p align="center">
-  <a href="https://github.com/iabhishek18">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=7F3FBF&center=true&vCenter=true&width=520&height=30&lines=data+%E2%86%92+training+%E2%86%92+evals+%E2%86%92+deploy;from+pixels+to+production+to+parameters;turning+ideas+into+shipped+products" alt="About typing" />
-  </a>
-</p>
-
-<table align="center">
-  <tr>
-    <td width="58%" valign="top">
-
-<h3>🙋 Who am I?</h3>
+# 👨‍💻 About me
 
 <p>
-  A <b>Software Engineer</b> from <b>India 🇮🇳</b> who loves building at the intersection of
-  <b>AI</b> and the <b>web</b> — from training &amp; fine-tuning models to shipping
-  full-stack products people actually use.
+  <img align="right" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding gif" />
+
+ 🤖 &emsp; Software Engineer working with <b>AI</b> — LLMs, agents & AI-powered products<br><br>
+ 🧠 &emsp; Training, fine-tuning & evaluating <b>AI models</b> (data → training → evals → deploy)<br><br>
+ ✌️ &emsp; Enjoy programming and sharing knowledge <br><br>
+ ❤️ &emsp; Love building web applications and learning new technologies<br><br>
+ 🎯 &emsp; Focused on Full Stack Development, AI Engineering & Problem Solving<br><br>
+ 🌱 &emsp; Currently learning advanced React, Node.js, Cloud & ML infrastructure<br><br>
+ 📧 &emsp; Reach me anytime: <a href="https://www.linkedin.com/in/abhishek-mishra-16678822a">LinkedIn</a><br><br>
+ 💬 &emsp; Ask me about anything <a href="https://github.com/iabhishek18/iabhishek18/issues">here</a>
+
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Role-Software_Engineer-F85D7F?style=flat-square&labelColor=0D1117" alt="Role" />
-  <img src="https://img.shields.io/badge/Based_in-India-7F3FBF?style=flat-square&labelColor=0D1117" alt="Location" />
-  <img src="https://img.shields.io/badge/Open_to-Collaborate-2EA043?style=flat-square&labelColor=0D1117" alt="Open to collaborate" />
-</p>
-
-<table>
-  <tr><td>🤖</td><td><b>AI Engineering</b> — LLMs, agents &amp; AI-powered products</td></tr>
-  <tr><td>🧠</td><td><b>Model Training</b> — fine-tuning, LoRA &amp; evaluation loops</td></tr>
-  <tr><td>🌐</td><td><b>Full Stack</b> — React, Next.js, Node.js, FastAPI</td></tr>
-  <tr><td>🎯</td><td><b>Problem Solving</b> — one line of code at a time</td></tr>
-</table>
-
-  </td>
-  <td width="42%" align="center" valign="middle">
-    <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Coding" />
-  </td>
-  </tr>
-</table>
-
-<details>
-  <summary><b>⚡ Right now</b> <sub>(click to expand)</sub></summary>
-  <br>
-
-| | |
-|:--|:--|
-| 🔭 **Working on** | AI-powered web apps &amp; model fine-tuning pipelines |
-| 🌱 **Learning** | Advanced React, Node.js, Cloud &amp; ML infrastructure |
-| 👯 **Looking to collaborate on** | Open-source AI tools &amp; developer products |
-| 💬 **Ask me about** | LLMs, full-stack dev, React, Python |
-| 🌙 **Fun fact** | Training models by day, shipping products by night |
-
-</details>
-
-<details>
-  <summary><b>🐍 me.py</b> <sub>(the developer, as code)</sub></summary>
-  <br>
+<br clear="right">
 
 ```python
 class AbhishekMishra:
@@ -126,18 +86,6 @@ class AbhishekMishra:
 me = AbhishekMishra()
 me.say_hi()
 ```
-
-</details>
-
-<details>
-  <summary><b>📫 Get in touch</b></summary>
-  <br>
-  <p>
-    <a href="https://www.linkedin.com/in/abhishek-mishra-16678822a"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/iabhishek18/iabhishek18/issues/new"><img src="https://img.shields.io/badge/Ask_me-Anything-F85D7F?style=for-the-badge&logo=github&logoColor=white" alt="Ask me anything" /></a>
-    <a href="https://github.com/iabhishek18?tab=repositories"><img src="https://img.shields.io/github/stars/iabhishek18?affiliations=OWNER&style=for-the-badge&label=Stars&color=7F3FBF&labelColor=0D1117&logo=github" alt="Stars" /></a>
-  </p>
-</details>
 
 <br>
 
