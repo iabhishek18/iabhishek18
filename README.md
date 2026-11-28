@@ -185,18 +185,14 @@ me.say_hi()
 <hr>
 <br>
 
-<h2 align="center">🎮 Arcade</h2>
+<h2 align="center">🚢 Play Sea Battle</h2>
 
-<p align="center"><samp>Three community games, played right here. Click a square, letter or column, press <b>Submit new issue</b>, and the board updates in about a minute.</samp></p>
-
-<h3 align="center">🚢 Sea Battle</h3>
-
-<p align="center"><samp>A fleet of 5 ships is hidden in the grid. Fire shots together until every ship is sunk.</samp></p>
+<p align="center"><samp>A fleet of 5 ships is hidden in the grid. Click any 🟦 square, press <b>Submit new issue</b>, and your shot lands in about a minute. Sink every ship together!</samp></p>
 
 <!-- BATTLE:START -->
 <div align="center">
 
-**Battle #1** · Shots fired: **1** · Ships left: **5/5**
+**Battle #1** · Shots fired: **0** · Ships left: **5/5**
 
 Click any 🟦 square to fire a shot
 
@@ -205,7 +201,7 @@ Click any 🟦 square to fire a shot
 | **1** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CD1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
 | **2** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CD2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
 | **3** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CD3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
-| **4** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | ⬜ | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
+| **4** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CD4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
 | **5** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CD5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
 | **6** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CD6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
 | **7** | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CA7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CB7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CC7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CD7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CE7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CF7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CG7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) | [🟦](https://github.com/iabhishek18/iabhishek18/issues/new?title=battle%7Cfire%7CH7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) |
@@ -219,107 +215,8 @@ Click any 🟦 square to fire a shot
 
 </div>
 
-<details><summary><b>🕹️ Last shots</b></summary>
-
-| Player | Target | Result |
-|:--|:-:|:-:|
-| [@iabhishek18](https://github.com/iabhishek18) | D4 | 🌊 miss |
-
-</details>
-
 <!-- BATTLE:END -->
 
-<h3 align="center">🔤 Dev Hangman</h3>
-
-<p align="center"><samp>Guess the hidden coding word one letter at a time. Six wrong letters and it's game over.</samp></p>
-
-<!-- HANGMAN:START -->
-<div align="center">
-
-**Round #1** · Category: **Web** · 10 letters · ❤️❤️❤️❤️❤️❤️
-
-```text
-  +---+
-  |   |
-      |
-      |
-      |
-      |
-=========
-
-   _ E _ _ E _ _ E _ _
-```
-
-**Pick a letter:**
-
-[**A**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CA&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**B**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CB&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**C**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CC&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**D**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CD&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · ~~E~~✅ · [**F**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CF&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**G**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CG&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**H**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CH&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**I**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CI&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.)  
-[**J**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CJ&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**K**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CK&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**L**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CL&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**M**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CM&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**N**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CN&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**O**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CO&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**P**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CP&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**Q**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CQ&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**R**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CR&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.)  
-[**S**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CS&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**T**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CT&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**U**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CU&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**V**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CV&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**W**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CW&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**X**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CX&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**Y**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CY&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.) · [**Z**](https://github.com/iabhishek18/iabhishek18/issues/new?title=hangman%7Cguess%7CZ&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+You+don%27t+need+to+change+anything%3B+the+board+updates+in+about+a+minute.)  
-
-🧠 Words solved: **0** · 💀 Words lost: **0**
-
-</div>
-
-<details><summary><b>🕹️ Last guesses</b></summary>
-
-| Player | Letter | Result |
-|:--|:-:|:-:|
-| [@iabhishek18](https://github.com/iabhishek18) | E | ✅ ×3 |
-
-</details>
-
-<details><summary><b>🥇 Top word hunters</b></summary>
-
-| | Player | Letters found |
-|:-:|:--|:-:|
-| 🥇 | [@iabhishek18](https://github.com/iabhishek18) | 3 |
-
-</details>
-
-<!-- HANGMAN:END -->
-
-<h3 align="center">🔴 Four in a Row</h3>
-
-<p align="center"><samp>Everyone plays the same game against my bot. Connect four 🔴 in a row (across, down or diagonally) to win.</samp></p>
-
-<!-- GAME:START -->
-
-<div align="center">
-
-**Game #1** · it's **your** turn 🔴 — click a column number to drop a disc
-
-| [**1**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**2**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**3**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**4**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**5**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**6**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) | [**7**](https://github.com/iabhishek18/iabhishek18/issues/new?title=four%7Cdrop%7C7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+you+don%27t+need+to+change+anything.+The+board+updates+in+about+a+minute.) |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | 🔴 | 🟡 | ⚪ | ⚪ |
-
-🏆 Community wins: **0** · 🤖 Bot wins: **0** · 🤝 Draws: **0**
-
-</div>
-
-<details><summary><b>🕹️ Last moves</b></summary>
-
-| Player | Move | Bot reply |
-|:--|:-:|:-:|
-| [@iabhishek18](https://github.com/iabhishek18) | 4 | 5 |
-
-</details>
-
-<details><summary><b>🥇 Top players</b></summary>
-
-| Player | Moves |
-|:--|:-:|
-| [@iabhishek18](https://github.com/iabhishek18) | 1 |
-
-</details>
-
-<sub>How it works: clicking a number opens a pre-filled issue; a GitHub Action plays your move, lets the bot reply and updates this board. Everyone plays the same game together.</sub>
-
-<!-- GAME:END -->
 
 <br>
 <hr>

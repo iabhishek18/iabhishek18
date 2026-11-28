@@ -4,19 +4,11 @@
   "best": null
  },
  "players": {},
- "recent": [
-  {
-   "user": "iabhishek18",
-   "cell": "D4",
-   "result": "\ud83c\udf0a miss"
-  }
- ],
+ "recent": [],
  "last_result": "",
  "game": 1,
- "fleet": "XX1dXTAgLDZbICxdMCAsNVtbIDoic2xsZWMiICwidGFvQiBsb3J0YVAiIDoiZW1hbiJ7ICx9XV0zICw3WyAsXTIgLDdbWyA6InNsbGVjIiAsInJleW9ydHNlRCIgOiJlbWFuInsgLH1dXTIgLDJbICxdMiAsMVsgLF0yICwwW1sgOiJzbGxlYyIgLCJlbmlyYW1idVMiIDoiZW1hbiJ7ICx9XV02ICwwWyAsXTUgLDBbICxdNCAsMFtbIDoic2xsZWMiICwicmVzaXVyQyIgOiJlbWFuInsgLH1dXTUgLDZbICxdNSAsNVsgLF01ICw0WyAsXTUgLDNbWyA6InNsbGVjIiAsInJlaXJyYUMiIDoiZW1hbiJ7Ww==",
- "shots": {
-  "D4": "\u2b1c"
- },
+ "fleet": "XX1dXTIgLDZbICxdMSAsNltbIDoic2xsZWMiICwidGFvQiBsb3J0YVAiIDoiZW1hbiJ7ICx9XV02ICw3WyAsXTUgLDdbWyA6InNsbGVjIiAsInJleW9ydHNlRCIgOiJlbWFuInsgLH1dXTEgLDNbICxdMSAsMlsgLF0xICwxW1sgOiJzbGxlYyIgLCJlbmlyYW1idVMiIDoiZW1hbiJ7ICx9XV03ICwzWyAsXTcgLDJbICxdNyAsMVtbIDoic2xsZWMiICwicmVzaXVyQyIgOiJlbWFuInsgLH1dXTQgLDVbICxdNCAsNFsgLF00ICwzWyAsXTQgLDJbWyA6InNsbGVjIiAsInJlaXJyYUMiIDoiZW1hbiJ7Ww==",
+ "shots": {},
  "sunk": [],
- "fired": 1
+ "fired": 0
 }

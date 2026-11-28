@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   move:
-    if: startsWith(github.event.issue.title, 'four|') || startsWith(github.event.issue.title, 'hangman|') || startsWith(github.event.issue.title, 'battle|')
+    if: startsWith(github.event.issue.title, 'battle|')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
