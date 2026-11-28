@@ -23,7 +23,8 @@ jobs:
       - name: Generate activity graph SVG
         run: python3 .github/scripts/activity_graph.py "${{ github.repository_owner }}" dist/activity-graph.svg 31
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # A PAT with read:user sees private contributions; the default token only sees public ones.
+          GITHUB_TOKEN: ${{ secrets.ACTIVITY_GRAPH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Push to activity-graph branch
         uses: crazy-max/ghaction-github-pages@v4
