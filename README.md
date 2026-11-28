@@ -218,6 +218,20 @@ me.say_hi()
 <hr>
 <br>
 
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iabhishek18/iabhishek18/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iabhishek18/iabhishek18/output/github-snake.svg" />
+    <img alt="Snake eating Abhishek's contribution graph" src="https://raw.githubusercontent.com/iabhishek18/iabhishek18/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<br>
+<hr>
+<br>
+
 <p align="center">
   <samp>
     <b>「 Love connecting with different people, so feel free to say hi! 🤝 」</b>
