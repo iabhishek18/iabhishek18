@@ -51,23 +51,44 @@
 <br>
 
 <!-- About Section -->
-# 👨‍💻 About me
+<h2>👨‍💻 <samp>~/about-me $</samp></h2>
 
 <p>
-  <img align="right" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding gif" />
-
- 🤖 &emsp; Software Engineer working with <b>AI</b> — LLMs, agents & AI-powered products<br><br>
- 🧠 &emsp; Training, fine-tuning & evaluating <b>AI models</b> (data → training → evals → deploy)<br><br>
- ✌️ &emsp; Enjoy programming and sharing knowledge <br><br>
- ❤️ &emsp; Love building web applications and learning new technologies<br><br>
- 🎯 &emsp; Focused on Full Stack Development, AI Engineering & Problem Solving<br><br>
- 🌱 &emsp; Currently learning advanced React, Node.js, Cloud & ML infrastructure<br><br>
- 📧 &emsp; Reach me anytime: <a href="https://www.linkedin.com/in/abhishek-mishra-16678822a">LinkedIn</a><br><br>
- 💬 &emsp; Ask me about anything <a href="https://github.com/iabhishek18/iabhishek18/issues">here</a>
-
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=16&duration=2500&pause=700&color=2EA043&vCenter=true&width=520&height=26&lines=%24+whoami+--verbose;%24+python+train.py+--model+llm+--lora;%24+npm+run+build+%26%26+git+push+origin+main;%24+echo+%22from+pixels+to+production+to+parameters%22" alt="Terminal typing" />
 </p>
 
-<br clear="right">
+<table>
+  <tr>
+    <td width="60%" valign="top">
+
+```console
+abhishek@github:~$ whoami
+Abhishek Mishra (@iabhishek18)
+
+abhishek@github:~$ cat role.txt
+Software Engineer · India 🇮🇳
+
+abhishek@github:~$ ls ~/focus
+ai-engineering/   model-training/
+full-stack/       problem-solving/
+
+abhishek@github:~$ cat pipeline.txt
+data → train → eval → deploy
+
+abhishek@github:~$ uptime
+always learning, always shipping 🚀
+```
+
+  </td>
+  <td width="40%" align="center" valign="middle">
+    <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Coding gif" />
+  </td>
+  </tr>
+</table>
+
+<details open>
+  <summary><samp><b>$ cat me.py</b></samp></summary>
+  <br>
 
 ```python
 class AbhishekMishra:
@@ -86,6 +107,41 @@ class AbhishekMishra:
 me = AbhishekMishra()
 me.say_hi()
 ```
+
+</details>
+
+<details>
+  <summary><samp><b>$ cat status.yaml</b></samp></summary>
+  <br>
+
+```yaml
+status:
+  working_on:   "AI-powered web apps & fine-tuning pipelines"
+  learning:     ["advanced React", "Node.js", "Cloud", "ML infrastructure"]
+  ml_workflow:  ["data curation", "fine-tuning / LoRA", "evals", "deployment"]
+  ask_me_about: ["LLMs", "agents", "full-stack dev", "Python"]
+  open_to:      "collaboration on open-source AI & dev tools"
+  editor:       ["VS Code", "Zed"]
+```
+
+</details>
+
+<details>
+  <summary><samp><b>$ ./contact.sh</b></samp></summary>
+  <br>
+
+```bash
+#!/usr/bin/env bash
+echo "github   → https://github.com/iabhishek18"
+echo "linkedin → https://www.linkedin.com/in/abhishek-mishra-16678822a"
+echo "issues   → https://github.com/iabhishek18/iabhishek18/issues"
+```
+
+  <p>
+    <a href="https://www.linkedin.com/in/abhishek-mishra-16678822a"><img src="https://img.shields.io/badge/--linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/iabhishek18/iabhishek18/issues/new"><img src="https://img.shields.io/badge/--ask--me--anything-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Ask me anything" /></a>
+  </p>
+</details>
 
 <br>
 
