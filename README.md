@@ -202,11 +202,27 @@ me.say_hi()
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | 🔴 | 🟡 | ⚪ | ⚪ |
 
 🏆 Community wins: **0** · 🤖 Bot wins: **0** · 🤝 Draws: **0**
 
 </div>
+
+<details><summary><b>🕹️ Last moves</b></summary>
+
+| Player | Move | Bot reply |
+|:--|:-:|:-:|
+| [@iabhishek18](https://github.com/iabhishek18) | 4 | 5 |
+
+</details>
+
+<details><summary><b>🥇 Top players</b></summary>
+
+| Player | Moves |
+|:--|:-:|
+| [@iabhishek18](https://github.com/iabhishek18) | 1 |
+
+</details>
 
 <sub>How it works: clicking a number opens a pre-filled issue; a GitHub Action plays your move, lets the bot reply and updates this board. Everyone plays the same game together.</sub>
 

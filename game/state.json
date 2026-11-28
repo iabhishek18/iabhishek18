@@ -50,19 +50,27 @@
    0,
    0,
    0,
-   0,
-   0,
+   1,
+   2,
    0,
    0
   ]
  ],
- "moves": 0,
+ "moves": 2,
  "stats": {
   "red": 0,
   "yellow": 0,
   "draw": 0
  },
- "players": {},
- "recent": [],
+ "players": {
+  "iabhishek18": 1
+ },
+ "recent": [
+  {
+   "user": "iabhishek18",
+   "col": 4,
+   "bot": 5
+  }
+ ],
  "last_result": ""
 }
