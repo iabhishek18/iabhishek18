@@ -211,7 +211,7 @@ me.say_hi()
 <br>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/7F3FBF/iabhishek18" alt="Abhishek's Contribution Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/iabhishek18/iabhishek18/activity-graph/activity-graph.svg" alt="Abhishek's Activity Graph" width="100%" />
 </p>
 
 <br>
