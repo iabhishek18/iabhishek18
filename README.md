@@ -2,10 +2,15 @@
   <img align="right" src="https://komarev.com/ghpvc/?username=iabhishek18&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
 </a>
 
+<!-- Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7F3FBF,100:F85D7F&height=220&section=header&text=Abhishek%20Mishra&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Model%20Trainer&descAlignY=58&descSize=20" alt="Header" width="100%" />
+</p>
+
 <!-- Animated Typing Intro -->
 <p align="center">
   <a href="https://github.com/iabhishek18">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Hey+There!+I+am+Abhishek+Mishra;Full+Stack+Web+Developer;Passionate+Problem+Solver;Always+Learning+New+Things&center=true&width=450&height=45&color=F85D7F&vCenter=true&size=22" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&lines=Hey+There!+I+am+Abhishek+Mishra;Software+Engineer+%F0%9F%9A%80;Building+with+AI+%26+LLMs+%F0%9F%A4%96;Training+%26+Fine-tuning+AI+Models+%F0%9F%A7%A0;Full+Stack+Web+Developer;Passionate+Problem+Solver;Always+Learning+New+Things&center=true&width=600&height=50&color=F85D7F&vCenter=true&size=24&pause=1000" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,7 +23,9 @@
 
 <p align="center">
   <samp>
-    「 I am a Full Stack Web Application Developer from <b>India</b> 」
+    「 I am a Software Engineer from <b>India</b> working with <b>AI</b> & training <b>AI models</b> 」
+    <br>
+    「 Full Stack Web Application Developer — from pixels to production to parameters 」
     <br>
     「 Building web apps & solving problems one line of code at a time 」
     <br>
@@ -36,35 +43,89 @@
   <a href="https://github.com/iabhishek18" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://github.com/iabhishek18?tab=followers" target="_blank">
+    <img src="https://img.shields.io/github/followers/iabhishek18?label=Followers&style=for-the-badge&color=7F3FBF&labelColor=0D1117&logo=github" alt="Followers" />
+  </a>
 </p>
 
 <br>
 
 <!-- About Section -->
-# About me
+# 👨‍💻 About me
 
 <p>
   <img align="right" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding gif" />
 
+ 🤖 &emsp; Software Engineer working with <b>AI</b> — LLMs, agents & AI-powered products<br><br>
+ 🧠 &emsp; Training, fine-tuning & evaluating <b>AI models</b> (data → training → evals → deploy)<br><br>
  ✌️ &emsp; Enjoy programming and sharing knowledge <br><br>
  ❤️ &emsp; Love building web applications and learning new technologies<br><br>
- 🎯 &emsp; Focused on Full Stack Development & Problem Solving<br><br>
- 🌱 &emsp; Currently learning advanced React, Node.js & Cloud technologies<br><br>
+ 🎯 &emsp; Focused on Full Stack Development, AI Engineering & Problem Solving<br><br>
+ 🌱 &emsp; Currently learning advanced React, Node.js, Cloud & ML infrastructure<br><br>
  📧 &emsp; Reach me anytime: <a href="https://www.linkedin.com/in/abhishek-mishra-16678822a">LinkedIn</a><br><br>
  💬 &emsp; Ask me about anything <a href="https://github.com/iabhishek18/iabhishek18/issues">here</a>
 
 </p>
 
-<br>
-<br>
+<br clear="right">
+
+```python
+class AbhishekMishra:
+    def __init__(self):
+        self.username   = "iabhishek18"
+        self.role       = "Software Engineer"
+        self.location   = "India 🇮🇳"
+        self.focus      = ["AI Engineering", "Model Training", "Full Stack Development"]
+        self.ai_stack   = ["PyTorch", "TensorFlow", "Hugging Face", "LangChain", "LLM APIs"]
+        self.web_stack  = ["React", "Next.js", "Node.js", "FastAPI", "PostgreSQL", "MongoDB"]
+        self.currently  = "Training models by day, shipping products by night 🌙"
+
+    def say_hi(self):
+        return "Thanks for dropping by! Let's build something intelligent together 🚀"
+
+me = AbhishekMishra()
+me.say_hi()
+```
+
 <br>
 
-## Use To Code
+## 🧠 AI & Machine Learning
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">🗂️<br><b>Data</b><br><sub>Collection, cleaning<br>& curation</sub></td>
+    <td align="center" width="25%">🏋️<br><b>Training</b><br><sub>Fine-tuning, LoRA<br>& RLHF-style loops</sub></td>
+    <td align="center" width="25%">📊<br><b>Evaluation</b><br><sub>Benchmarks, evals<br>& error analysis</sub></td>
+    <td align="center" width="25%">🚀<br><b>Deployment</b><br><sub>APIs, agents<br>& AI products</sub></td>
+  </tr>
+</table>
+
+<br>
+
+## 🛠️ Use To Code
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
   <img src="https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -73,11 +134,13 @@
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-092749?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=000000" alt="Tailwind" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Visual_Studio_Code-0078d7?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VSCode" />
@@ -87,7 +150,30 @@
 
 <br>
 
-## Repos:
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/iabhishek18/hydra-bridge">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iabhishek18&repo=hydra-bridge&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="hydra-bridge" />
+  </a>
+  <a href="https://github.com/iabhishek18/ai-image-generator">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iabhishek18&repo=ai-image-generator&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="ai-image-generator" />
+  </a>
+  <a href="https://github.com/iabhishek18/stock-market-lstm">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iabhishek18&repo=stock-market-lstm&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="stock-market-lstm" />
+  </a>
+  <a href="https://github.com/iabhishek18/ai-resume-builder">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iabhishek18&repo=ai-resume-builder&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="ai-resume-builder" />
+  </a>
+  <a href="https://github.com/iabhishek18/AI-driven-SeatMaster">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iabhishek18&repo=AI-driven-SeatMaster&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="AI-driven-SeatMaster" />
+  </a>
+  <a href="https://github.com/iabhishek18/inventory-order-management">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iabhishek18&repo=inventory-order-management&theme=radical&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="inventory-order-management" />
+  </a>
+</p>
+
+## 📂 Repos:
 
 <p align="left">
   <a href="https://github.com/iabhishek18?tab=repositories" target="_blank">
@@ -98,6 +184,8 @@
 <br>
 <hr>
 <br>
+
+<h2 align="center">📈 GitHub Analytics</h2>
 
 <p align="center">
   <a href="https://github.com/iabhishek18">
@@ -136,4 +224,8 @@
     <br><br>
     <b>「 Happy Coding! 🚀 」</b>
   </samp>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F85D7F,50:7F3FBF,100:0D1117&height=120&section=footer" alt="Footer" width="100%" />
 </p>
